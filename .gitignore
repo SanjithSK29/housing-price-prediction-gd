@@ -1,0 +1,32 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# LibreOffice lock files
+.~lock.*#
+
+# IDE files
+.vscode/
+.idea/
+
+# Model files (if large)
+*.pkl
+*.joblib
+
+# Data files (uncomment if datasets are large)
+# *.csv
+# *.json
+# *.parquet 
